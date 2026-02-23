@@ -1,0 +1,42 @@
+@media(max-width:1414px){
+    .header-container{
+        justify-content: space-around;
+    }
+}
+
+@media(max-width:1322px) {
+    .header__burger-btn{
+        display: block;
+    }
+
+    .header-container{
+        justify-content: space-evenly;
+    }
+
+    .header-menu{
+        flex-direction: column;
+        row-gap: 10px;
+        width: 350px;
+        position: absolute;
+        right: -350px;
+        top: 0;
+        background-color: blue;
+        padding: 100px 20px 40px 20px;
+        transition: transform .5s;
+    }
+
+    .nav-list{
+        display: block;
+    }
+
+    .menu-link{
+        color:white;
+        font-size: 21px;
+        display: block;
+        padding: 10px 0 0 0 ;
+    }
+
+    .header.open .header-menu{
+        transform: translateX(-100%);
+    }
+}

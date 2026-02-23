@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <title>GitPod</title>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href=""><img src="img/logo.svg" alt=""></a>
+            <nav class="header-menu">
+            <ul class="nav-list">
+                <li><a class="menu-link" href="">Features</a></li>
+                <li><a class="menu-link" href="">Pricing</a></li>
+                <li><a class="menu-link" href="">Blog</a></li>
+                <li><a class="menu-link" href="">Docs</a></li>
+                <li><a class="menu-link" href="">Changelog</a></li>
+                <li><a class="menu-link" href="">We're hiring</a></li>
+            </ul>
+                <button class="btn-login">Login</button>
+            </nav>
+            <button class="header__burger-btn" id="burger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-container">
+             <div class="hero-left">
+                <h1>Always <br> Ready to Code.</h1>
+                <p class="hero-text">Spin up fresh, automated dev environments <br> for each task, in the cloud, in seconds.</p>
+                <div class="hero-left-btn">
+                    <button>Try Now</button>
+                    <p>Open a workspace. <br> Start from any Git context.</p>
+                </div>
+                <ul class="hero-img">
+                    <li><span class="span-lis"><img src="img/icons/icons.svg" alt="1"></span></li>
+                    <li><img src="img/icons/github.svg" alt="2"></li>
+                    <li><img src="img/icons/icons2.svg" alt="3"></li>
+                </ul>
+            </div>
+                <img src="img/Rectangle.png" alt="">
+            </div>
+        </section>
+        <section class="select">
+            <div class="container select-container">
+                <h2>Select project,<br><s>check dependencies, checkout branch, view <br>
+readme.txt, install tools, run build, run test,</s><br>start coding.</h2>
+            </div>
+        </section>
+        <section class="ci">
+            <div class="container ci-container">
+                <div class="ci-left">
+                    <div>
+                    <h3>Think CI/CD for dev environments</h3>
+                    <p>We invented prebuilds so application code, configuration and infrastructure can all be stored as machine-executable code in your git repositories and applied to dev environments automatically and continuously.</p>
+                    </div>
+                     <div class="buttons-ci">
+                        <button>More on prebuilds</button>
+                        <button>Documentation</button>
+                     </div>
+                </div>
+                <img src="img/code.png" alt="code">
+            </div>
+        </section>
+        <section class="remote">
+            <div class="container remote-container">
+                <h1>Remote-first. Secure by design.</h1>
+                <img src="img/code2.png" alt="code2">
+                <div class="text-button">
+                    <p>You no longer need an over-powered laptop to code, Gitpod works just as smoothly on a Chromebook or iPad. All you need is a browser. Gitpod centralizes all source code and never stores it on insecure machines and networks.</p>
+                    <div class="remote-button">
+                        <button><img src="img/icons/chrome.svg" alt="chrome"></button>
+                        <button><img src="img/icons/fire.svg" alt="firefox"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="devolpers">
+            <div class="container devolpers-container">
+                <h1>Used by 400,000+ developers.</h1>
+                <div class="devolpers-img">
+                    <img src="img/icons/Frame1.png" alt="Frame1">
+                    <img src="img/icons/Frame2.png" alt="Frame2">
+                    <img src="img/icons/Frame3.png" alt="Frame3">
+                    <img src="img/icons/Frame4.png" alt="Frame4">
+                </div>
+                <img src="img/icons/Frame.png" alt="">
+            </div>
+        </section>
+        <section class="started">
+            <h1 class="started-h1 container">Get started now</h1>
+            <div class="container started-container">
+                <div class="started-left">
+                    <h1>Connect Git repository</h1>
+                    <p class="started-left_p">Select a Git provider to start with an existing <br> project from any Git context.</p>
+                    <ul class="started-left_list">
+                        <li>
+                            <button class="button-left_gitlab">
+                                <img src="img/icons/gitlab.svg" alt="GitLab">
+                                Continue with GitLab
+                            </button>
+                        </li>
+                        <li>
+                            <button class="button-left_github">
+                                <img src="img/icons/github2.svg" alt="GitHub">
+                                Continue with GitHub
+                            </button>
+                        </li>
+                        <li>
+                            <button class="button-left_bitbroket">
+                                <img src="img/icons/bitbuket.svg" alt="BitBroket">
+                                Continue with Bitbucket
+                            </button>
+                        </li>
+                    </ul>
+                    <p>Or prefix any GitLab, GitHub or Bitbucket URL <br> with</p>
+                    <span>gitpod.io/#</span>
+                </div>
+                <div class="started-right">
+                    <h1>Launch an example workspace</h1>
+                    <p class="started-right_p">Dive into one of our example workspaces</p>
+                    <ul class="started-right_list">
+                        <li class="started-right_link">
+                            <div class="list-right">
+                                <img src="img/icons/typescritp.svg" alt="TypeScript">
+                                <p>Node or TypeScript</p>
+                            </div>
+                            <a href="">Launch workspace</a>
+                        </li>
+                        <li class="started-right_link">
+                            <div class="list-right">
+                                <img src="img/icons/python.svg" alt="Python">
+                                <p>Python</p>
+                            </div>
+                            <a href="">Launch workspace</a>
+                        </li>
+                        <li class="started-right_link">
+                            <div class="list-right">
+                                <img src="img/icons/go.svg" alt="Go">
+                                <p>Go</p>
+                            </div>
+                            <a href="">Launch workspace</a>
+                        </li>
+                        <li class="started-right_link">
+                            <div class="list-right">
+                                <img src="img/icons/rust.svg" alt="rust">
+                                <p>Rust</p>
+                            </div>
+                            <a href="">Launch workspace</a>
+                        </li>
+                        <li class="started-right_link">
+                            <div class="list-right">
+                                <img src="img/icons/java.svg" alt="Java">
+                                <p>Java</p>
+                            </div>
+                            <a href="">Launch workspace</a>
+                        </li>
+                        <li class="started-right_link">
+                            <div class="list-right">
+                                <img src="img/icons/svelte.svg" alt="">
+                                <p>Svelte</p>
+                            </div>
+                            <a href="">Launch workspace</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-list">
+                <ul class="list-footer">
+                    <li class="link-footer">
+                        <p>Gitpod</p>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Home</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Features</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Pricing</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Changelog</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Self-Hosted</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Gitpod vs GitHub <br> Codespaces</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Status</a>
+                    </li>
+                </ul>
+                <ul class="list-footer">
+                    <li class="link-footer">
+                        <p>Developer</p>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Getting started</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Screencasts</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Blog</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Documentation</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Report a bug</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Community</a>
+                    </li>
+                </ul>
+                <ul class="list-footer">
+                    <li class="link-footer">
+                        <p>Company</p>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">About</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Careers*</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Contact</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Media Kit</a>
+                    </li>
+                </ul>
+                <ul class="list-footer">
+                    <li class="link-footer">
+                        <p>Legal</p>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Imprint</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Terms of Service</a>
+                    </li>
+                    <li class="link-footer">
+                        <a href="">Privacy Policy</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-gitpad">
+                <div class="gitpad">
+                    <img src="img/icons/GitPad.svg" alt="GitPad" width="24px">
+                    <p>Copyright © 2021 Gitpod</p>
+                </div>
+                <ul class="gitpad-list">
+                    <li class="gitpad-link">
+                        <a href="">
+                            <img src="img/icons/twitter.svg" alt="twitter">
+                        </a>
+                    </li>
+                    <li class="fitpad-link">
+                        <a href="">
+                            <img src="img/icons/githubyellow.svg" alt="GitHub">
+                        </a>
+                    </li>
+                    <li class="fitpad-link">
+                        <a href="">
+                            <img src="img/icons/telega.svg" alt="Telegram">
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script defer src="js/script.js"></script>
+</body>
+</html>
